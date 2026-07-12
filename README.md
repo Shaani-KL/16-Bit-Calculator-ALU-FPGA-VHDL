@@ -4,7 +4,7 @@ A 16-bit ALU implemented on the DE0 Nano in VHDL, supporting addition, subtracti
 Hardware
 
 
-Board: Altera DE0 Nano (Cyclone IV EP4CE22F17C6)
+Board: DE0 Nano (Cyclone IV EP4CE22F17C6)
 Tool: Quartus II 13.0
 Clock: 50 MHz
 
